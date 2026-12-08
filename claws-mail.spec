@@ -8,8 +8,8 @@
 
 Summary:	The user-friendly, lightweight and fast GTK3 based email client
 Name:		claws-mail
-Version:	4.4.0
-Release:	3
+Version:	4.4.1
+Release:	1
 License:	GPLv3+
 Group:		Networking/Mail
 Url:		https://www.claws-mail.org
